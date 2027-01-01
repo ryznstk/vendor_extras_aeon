@@ -239,3 +239,8 @@ PRODUCT_COPY_FILES += \
 # LockStyles (ClockMaker)
 PRODUCT_PACKAGES += \
     LunarisLockStyles
+
+# SEPolicy
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
+    vendor/extras/sepolicy/private
+
